@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "http://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>oz.tiram@gmail.com</email>
+		<name>Oz Tiram</name>
+	</maintainer>
+	<longdescription lang="en">
+		Gdlv is a graphical frontend to Delve for Linux, Windows and macOS.
+	</longdescription>
+	<upstream>
+		<remote-id type="github">aarzilli/gdlv</remote-id>
+	</upstream>
+</pkgmetadata>
