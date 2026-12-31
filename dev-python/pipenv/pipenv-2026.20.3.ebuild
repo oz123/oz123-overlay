@@ -19,8 +19,6 @@ KEYWORDS="~amd64 ~arm64 ~riscv"
 PATCHES=(
 	"${FILESDIR}/pipenv-${PV}-0001-Append-always-install-to-pip-extra-args.patch"
 	"${FILESDIR}/pipenv-${PV}-0002-Inject-system-packages.patch"
-	"${FILESDIR}/pipenv-${PV}-0003-fix-graph-inject-pipdeptree-parent-into-PYTHONPATH.patch"
-
 )
 
 RDEPEND="
